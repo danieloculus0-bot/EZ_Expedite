@@ -18,7 +18,6 @@ Standalone no-fee manufacturing occurrence/action-expediting application with RM
 
 ## Browser-only EZ RMA Local
 
-**[Open EZ RMA Local (GitHub Pages)](https://danieloculus0-bot.github.io/BEAN/rma-local/)**
 
 A separate installable, static HTML/JavaScript RMA tracker based on the core EZ Expedite workflow is in [web-rma](web-rma/README.md). It is hosted on the existing BEAN Pages deployment.
 
